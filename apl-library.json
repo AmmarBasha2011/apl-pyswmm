@@ -3,7 +3,7 @@
  "package": "pyswmm",
  "version": "1.0.0",
  "title": "مكتبة pyswmm للغة APL",
- "description": "مكتبة pyswmm للغة APL. كلمات عربية للغة APL تلف حزمة pyswmm.",
+ "description": "محاكاة شبكات تصريف الأمطار بأسماء عربية: العُقد والوصلات والمخرجات.",
  "entry": "pyswmm_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
